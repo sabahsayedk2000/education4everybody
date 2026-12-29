@@ -181,15 +181,31 @@ textarea {
   flex-shrink: 0;
 }
 
-.brand-mark {
-  width: 44px;
-  height: 44px;
+.brand-logo-wrap {
+  width: 48px;
+  height: 48px;
   border-radius: 12px;
-  background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
-  color: var(--gold-light);
+  background: #ffffff;
+  border: 1px solid rgba(15, 37, 68, 0.1);
   display: grid;
   place-items: center;
-  box-shadow: 0 6px 16px rgba(15, 37, 68, 0.2);
+  padding: 3px;
+  box-shadow: 0 4px 12px rgba(15, 37, 68, 0.08);
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+.brand-logo-footer {
+  width: 46px;
+  height: 46px;
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+.brand-logo-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 8px;
 }
 
 .brand-text {
@@ -200,14 +216,22 @@ textarea {
 
 .brand-name {
   font-family: 'Plus Jakarta Sans', sans-serif;
-  font-size: 1.18rem;
+  font-size: 1.2rem;
   font-weight: 800;
   color: var(--navy);
   letter-spacing: -0.025em;
 }
 
+.brand-num {
+  color: #e6951d;
+}
+
 .brand-accent {
   color: var(--emerald);
+}
+
+.brand-light .brand-accent {
+  color: #2dd4bf;
 }
 
 .brand-tag {
@@ -695,6 +719,25 @@ textarea {
 .stat-label {
   font-size: 0.84rem;
   color: var(--text-muted);
+}
+
+/* Official Brand Banner Showcase */
+.banner-showcase-wrap {
+  margin-top: 32px;
+}
+
+.banner-showcase {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-md);
+  background: #ffffff;
+}
+
+.banner-showcase-img {
+  width: 100%;
+  height: auto;
+  display: block;
 }
 
 /* ==========================================================================
